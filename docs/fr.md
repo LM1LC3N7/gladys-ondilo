@@ -111,5 +111,4 @@ Les recommandations gardent la langue de votre compte Ondilo.
 Vous vous identifiez sur la page d'Ondilo elle-même : votre mot de passe ne
 passe jamais par Gladys. Gladys conserve les jetons d'accès fournis par Ondilo
 (jamais affichés dans l'interface) et l'intégration ne parle qu'à
-`interop.ondilo.com`. ICO et Ondilo sont des marques d'Ondilo ; cette
-intégration est sans lien avec Ondilo.
+`interop.ondilo.com`. Ondilo et ICO, ainsi que leurs logos, sont des marques d'Ondilo SAS. Cette intégration est non officielle, sans lien avec Ondilo SAS ni approuvée par Ondilo SAS.

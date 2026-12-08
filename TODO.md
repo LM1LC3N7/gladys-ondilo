@@ -43,6 +43,8 @@ No dedicated topic for this integration. Once the 10 integrations claimed on
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official ICO logo from the header of https://ondilo.com/en/ (ICO_logo_RVB-Blue.svg, northeast corner); Ondilo SAS read in https://ondilo.com/en/legal-notice/ (only a general clause on the site's elements, no logo rule; no press kit); no THIRD_PARTY_NOTICES.md in this repo. Existing ICO mention kept.
+
 - **Device id = Ondilo pool id**, not the ICO serial: the measures belong to
   the pool, so the history continues when the ICO is replaced.
 - **Salt in ppm**: Gladys has no salt category nor g/L unit; Ondilo returns

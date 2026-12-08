@@ -103,5 +103,4 @@ The recommendations keep the language of your Ondilo account.
 
 You sign in on Ondilo's own page: your password never goes through Gladys.
 Gladys keeps the access tokens Ondilo gives (never shown in the interface)
-and the integration only talks to `interop.ondilo.com`. ICO and Ondilo are
-trademarks of Ondilo; this integration is not affiliated with Ondilo.
+and the integration only talks to `interop.ondilo.com`. Ondilo and ICO, and their logos, are trademarks of Ondilo SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ondilo SAS.

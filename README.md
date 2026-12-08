@@ -74,5 +74,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Ondilo and ICO are trademarks of Ondilo; this project is not
-affiliated with Ondilo.
+Apache-2.0. Ondilo and ICO, and their logos, are trademarks of Ondilo SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ondilo SAS.
